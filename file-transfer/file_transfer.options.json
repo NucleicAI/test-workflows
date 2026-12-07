@@ -1,0 +1,5 @@
+{
+  "google_project": "<PROJECT>",
+  "gcp_batch_gcs_root": "gs://<BUCKET>/<PREFIX>",
+  "google_compute_service_account": "<SERVICE_ACCOUNT_EMAIL>"
+}
