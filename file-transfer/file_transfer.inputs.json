@@ -1,0 +1,4 @@
+{
+  "file_transfer.input_file": "gs://<BUCKET>/<PREFIX>/input.bin",
+  "file_transfer.input_sha256": "<SHA256>"
+}
